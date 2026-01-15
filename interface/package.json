@@ -15,7 +15,7 @@
     "react-bootstrap": "^1.0.1",
     "react-dom": "^16.13.1",
     "react-router-dom": "^5.1.2",
-    "react-scripts": "3.4.1"
+    "react-scripts": "5.0.1"
   },
   "scripts": {
     "start": "export BROWSER=none && react-scripts start",
@@ -59,7 +59,7 @@
     ]
   },
   "devDependencies": {
-    "electron": "^13.6.6",
-    "electron-builder": "^22.4.1"
+    "electron": "^35.7.5",
+    "electron-builder": "^26.4.0"
   }
 }
